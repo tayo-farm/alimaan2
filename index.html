@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c2e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFXElEQVR4nO3d3Y0TMRSGYYO4Q4jtgAKQoAFEJWwflEAfdIJogAsKoIOVEPdcDBoNyfx45ju2z7Hf5zKws7HzxpkkTvbZ60/vEnDV89ZXALERECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJC8aH0FYOnp86v7Cx++/C73GwmoB6vd3P9riZIIKLb9dFb/s21GnAMFdqoe8ae2EFBUSgeGDRFQSHoBVg0RUDxWt73JcQgoGNszGP1oBAQJAUViu/yYHJOAICEgSAgojBKPX/qRCQgSAoKEgCAhIEgICBICgoSAwii3M1U5MgFBQkCQEFAkJR7FxGMSECQEFIztIqQfjYDisWrI5DgEFJJ+21tVSEBRKQUYPg4SUGDXOrA9i+KjzbFNNWTuCOOz8Vg3l8G3c0BStJVVnANBQkCQEBAkBAQJAUFCQJCUehr/9PVHoSO78vD4vvVVaOzZ60/vzA86SD2zkTOyfwgbrZ405JBnxgENO5XDDpyTaEgICBICgoSAICEgSAgopbFfyBER0L96aOia0QNadkNDFwwd0H0xNHTW0AGtoqFTxg1oJxQayjdoQIeJ0FCmEQPKiWPYN0fPGi4g6rE1VkDUY45PppZS7m+j7Kv84dSBVqCay0+reqZfXfO3jxLQIPXUvw5DBDRaPZM616T/gDhxLqrzgKintM4DQml+n8Y/PL4X1waHy4/5c+zmp1xOVyB9k9cI9RQ65ikeA9I3eTmsp1fuAtI3eVFPTb4C2rrt8xuinsocBbR/2+eUQT31eQnIqg9U5iWgzIVB3IfK8mPOS0BJa4h6WnEUULraEPU05CugdL4h6mnLXUDpTEPU05zHgBK3ehxOA0pGDRFiaX4DSvLNTz0VuA4oCREMUg/bOY5dSMFnPeY3dvN6kucNZUtPX3/kv4/hs56Jh5vcVoAVaOI5i5GFCSjlNURnlUUKKB31QT31BQsorVUyXUI9TcQ4ib6x1RDqi7cCwRUCgoSAICEgSAgIEgKChIAgCfk6UFfefl+58OeH6tfjIvu/Gz/ma3rLzQJZb7mvdnNPKKnOF3ewAlWXmc7yPztekOxXoCQvQi8/vrm/8M+3X8oxi7rfq7S+CK2lc2KwZzKq9r1BRQJKlxpancp7rkra2eZ229D/9VwcbEZDlb9yqlRAh5aFZc7m0nJm/X/pQseDbfM0XpzQm59yftre92Abvw50bUL1n22iy8E2CGi+D+mTMh/B2/1y1v1gawdUbvCupnUywmCbPYRZrclu1/aljgfLe2GQVA3I8IRgyefJwSCDZQWChIAg8ftm6vLlV4cnj4ZCj9TpCnTzHpCr979sRR+px4BWJzHczOboYKTuAtqZvlgze6iPkboLCLFUDWjeimB7D5uP5mqrwyCDZQWCpFlAW/fLneex4ba6zlav5NmRbh2nrdoB5Sy8q9N3+AKJkyV96fAqXRtpzpGrabAC5Zwc3Ezi4T3Sz4TeOBxs5kiT18E2fiX6z7dfW1N2eEd0uJ7v2xpszpLjdrBtzoGW96FrU+N5n/mNvgfb7FMZ6W5DwrVPunib0C29DrZlQGljU0v+sy2HE7qjy8E2DmhyYW+Uz9nM0dlgXQQ00f/ubiDdDNZRQLPVyfU/lddEH6zHgBAI74VBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkfwGzSPUFjjmCJgAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFXElEQVR4nO3d3Y0TMRSGYYO4Q4jtgAKQoAFEJWwflEAfdIJogAsKoIOVEPdcDBoNyfx45ju2z7Hf5zKws7HzxpkkTvbZ60/vEnDV89ZXALERECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJC8aH0FYOnp86v7Cx++/C73GwmoB6vd3P9riZIIKLb9dFb/s21GnAMFdqoe8ae2EFBUSgeGDRFQSHoBVg0RUDxWt73JcQgoGNszGP1oBAQJAUViu/yYHJOAICEgSAgojBKPX/qRCQgSAoKEgCAhIEgICBICgoSAwii3M1U5MgFBQkCQEFAkJR7FxGMSECQEFIztIqQfjYDisWrI5DgEFJJ+21tVSEBRKQUYPg4SUGDXOrA9i+KjzbFNNWTuCOOz8Vg3l8G3c0BStJVVnANBQkCQEBAkBAQJAUFCQJCUehr/9PVHoSO78vD4vvVVaOzZ60/vzA86SD2zkTOyfwgbrZ405JBnxgENO5XDDpyTaEgICBICgoSAICEgSAgopbFfyBER0L96aOia0QNadkNDFwwd0H0xNHTW0AGtoqFTxg1oJxQayjdoQIeJ0FCmEQPKiWPYN0fPGi4g6rE1VkDUY45PppZS7m+j7Kv84dSBVqCay0+reqZfXfO3jxLQIPXUvw5DBDRaPZM616T/gDhxLqrzgKintM4DQml+n8Y/PL4X1waHy4/5c+zmp1xOVyB9k9cI9RQ65ikeA9I3eTmsp1fuAtI3eVFPTb4C2rrt8xuinsocBbR/2+eUQT31eQnIqg9U5iWgzIVB3IfK8mPOS0BJa4h6WnEUULraEPU05CugdL4h6mnLXUDpTEPU05zHgBK3ehxOA0pGDRFiaX4DSvLNTz0VuA4oCREMUg/bOY5dSMFnPeY3dvN6kucNZUtPX3/kv4/hs56Jh5vcVoAVaOI5i5GFCSjlNURnlUUKKB31QT31BQsorVUyXUI9TcQ4ib6x1RDqi7cCwRUCgoSAICEgSAgIEgKChIAgCfk6UFfefl+58OeH6tfjIvu/Gz/ma3rLzQJZb7mvdnNPKKnOF3ewAlWXmc7yPztekOxXoCQvQi8/vrm/8M+3X8oxi7rfq7S+CK2lc2KwZzKq9r1BRQJKlxpancp7rkra2eZ229D/9VwcbEZDlb9yqlRAh5aFZc7m0nJm/X/pQseDbfM0XpzQm59yftre92Abvw50bUL1n22iy8E2CGi+D+mTMh/B2/1y1v1gawdUbvCupnUywmCbPYRZrclu1/aljgfLe2GQVA3I8IRgyefJwSCDZQWChIAg8ftm6vLlV4cnj4ZCj9TpCnTzHpCr979sRR+px4BWJzHczOboYKTuAtqZvlgze6iPkboLCLFUDWjeimB7D5uP5mqrwyCDZQWCpFlAW/fLneex4ba6zlav5NmRbh2nrdoB5Sy8q9N3+AKJkyV96fAqXRtpzpGrabAC5Zwc3Ezi4T3Sz4TeOBxs5kiT18E2fiX6z7dfW1N2eEd0uJ7v2xpszpLjdrBtzoGW96FrU+N5n/mNvgfb7FMZ6W5DwrVPunib0C29DrZlQGljU0v+sy2HE7qjy8E2DmhyYW+Uz9nM0dlgXQQ00f/ubiDdDNZRQLPVyfU/lddEH6zHgBAI74VBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkfwGzSPUFjjmCJgAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>الإيمان ٢</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;touch-action:manipulation;overscroll-behavior:none}
+body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;background:#eef3ee;color:#16301f;font-size:19px}
+header{background:#0f5c2e;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 10px;position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:24px;margin:0}
+.sub{font-size:14px;opacity:.85}
+.refresh{background:#ffd43b;color:#3a2e00;border:0;border-radius:12px;padding:10px 14px;font:inherit;font-weight:700;font-size:17px}
+.tabs{display:flex;gap:6px;margin-top:10px}
+.tab{flex:1;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:12px;padding:12px 4px;font:inherit;font-size:17px;font-weight:700}
+.tab.on{background:#fff;color:#0f5c2e}
+main{padding:12px 12px 90px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+.st{background:#fff;border-radius:16px;padding:12px;box-shadow:0 1px 4px #0001}
+.st b{display:block;font-size:26px}
+.st span{font-size:15px;color:#51695a}
+.st.g b{color:#0f7a3a}.st.r b{color:#c0392b}.st.o b{color:#c77700}
+.filters{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
+.chip{white-space:nowrap;background:#fff;border:2px solid #cfdccf;border-radius:20px;padding:8px 14px;font:inherit;font-size:16px;color:#16301f}
+.chip.on{background:#0f5c2e;color:#fff;border-color:#0f5c2e}
+input[type=search],input,textarea,select{width:100%;font:inherit;font-size:19px;padding:12px;border:2px solid #cfdccf;border-radius:12px;background:#fff;color:#16301f}
+textarea{min-height:80px}
+label{display:block;font-weight:700;margin:12px 0 5px}
+.card{background:#fff;border-radius:18px;padding:14px;margin-bottom:10px;box-shadow:0 1px 4px #0001;border-right:7px solid #9aa9a0}
+.card.delivered{border-color:#1f9d4d}.card.partial{border-color:#e69500}.card.failed{border-color:#d33f2f}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.name{font-size:21px;font-weight:700}
+.muted{color:#5a7062;font-size:16px}
+.badge{border-radius:10px;padding:4px 10px;font-size:15px;font-weight:700;color:#fff;background:#8a9a90;white-space:nowrap}
+.badge.delivered{background:#1f9d4d}.badge.partial{background:#e69500}.badge.failed{background:#d33f2f}
+.due{font-size:20px;font-weight:700;color:#0f5c2e}
+.btn{border:0;border-radius:14px;padding:14px;font:inherit;font-weight:700;font-size:19px;background:#0f5c2e;color:#fff;width:100%}
+.btn.s{background:#e3ece4;color:#0f5c2e}
+.btn.red{background:#d33f2f}.btn.org{background:#e69500}.btn.grn{background:#1f9d4d}
+.btns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.btns2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.fab{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:18px;width:64px;height:64px;border-radius:32px;background:#ffd43b;color:#3a2e00;border:0;font-size:36px;font-weight:700;box-shadow:0 4px 12px #0004;z-index:6}
+.sheet{position:fixed;inset:0;background:#0007;z-index:20;display:none}
+.sheet.on{display:block}
+.pane{position:absolute;bottom:0;left:0;right:0;max-height:94%;overflow:auto;background:#fff;border-radius:22px 22px 0 0;padding:16px 14px calc(24px + env(safe-area-inset-bottom))}
+.pane h2{margin:0 0 4px;font-size:23px}
+canvas{width:100%;height:170px;border:2px dashed #9bb3a1;border-radius:12px;background:#fafdfa;touch-action:none}
+img.proof{width:100%;max-height:260px;object-fit:cover;border-radius:12px;margin-top:6px}
+.empty{text-align:center;color:#5a7062;padding:40px 10px}
+.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#16301f;color:#fff;padding:12px 18px;border-radius:14px;z-index:40;display:none}
+.line{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e3ece4}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div><h1>الإيمان ٢</h1><div class="sub" id="today"></div></div><button class="refresh" id="refresh">تحديث</button></div>
+ <div class="tabs"><button class="tab on" data-t="orders">الطلبات</button><button class="tab" data-t="sum">الملخص</button><button class="tab" data-t="more">المزيد</button></div>
+</header>
+<main>
+ <section id="orders">
+  <div class="stats" id="stats"></div>
+  <input type="search" id="q" placeholder="ابحث باسم العميل أو المكان">
+  <div class="filters" id="filters" style="margin-top:10px"></div>
+  <div id="list"></div>
+ </section>
+ <section id="sum" hidden></section>
+ <section id="more" hidden></section>
+</main>
+<button class="fab" id="add" aria-label="طلب جديد">+</button>
+<div class="sheet" id="sheet"><div class="pane" id="pane"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='iman2.orders.v1';
+const ST={new:'جديد',delivered:'تم التسليم',partial:'تسليم جزئي',failed:'فشل التسليم'};
+let orders=[];try{orders=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){orders=[]}
+let flt='all',tab='orders',q='';
+const $=s=>document.querySelector(s);
+const nf=n=>(Math.round(+n||0)).toLocaleString('ar-EG');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(orders))}catch(e){toast('المساحة امتلأت، احذف صور قديمة')}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200)};
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dayKey=d=>new Date(d).toLocaleDateString('en-CA');
+$('#today').textContent=new Date().toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+
+function stats(){
+ const del=orders.filter(o=>o.status==='delivered'||o.status==='partial');
+ const due=orders.reduce((s,o)=>s+(+o.total||0),0);
+ const col=orders.reduce((s,o)=>s+(+o.collected||0),0);
+ const left=orders.filter(o=>o.status!=='failed').reduce((s,o)=>s+Math.max(0,(+o.total||0)-(+o.collected||0)),0);
+ $('#stats').innerHTML=`<div class="st"><b>${nf(orders.length)}</b><span>كل الطلبات</span></div>
+ <div class="st g"><b>${nf(del.length)}</b><span>اتسلمت</span></div>
+ <div class="st g"><b>${nf(col)} ج</b><span>اتحصل</span></div>
+ <div class="st o"><b>${nf(left)} ج</b><span>لسه مستحق</span></div>`;
+}
+function renderFilters(){
+ const f=[['all','الكل'],['new','جديد'],['delivered','تم التسليم'],['partial','جزئي'],['failed','فشل']];
+ $('#filters').innerHTML=f.map(([k,v])=>`<button class="chip ${flt===k?'on':''}" data-f="${k}">${v}</button>`).join('');
+}
+function renderList(){
+ let l=orders.slice().sort((a,b)=>b.ts-a.ts);
+ if(flt!=='all')l=l.filter(o=>o.status===flt);
+ if(q)l=l.filter(o=>(o.customer+' '+o.place+' '+o.items).includes(q));
+ $('#list').innerHTML=l.length?l.map(o=>{const left=Math.max(0,(+o.total||0)-(+o.collected||0));
+ return `<div class="card ${o.status}" data-id="${o.id}"><div class="row"><div class="name">${esc(o.customer)}</div><span class="badge ${o.status}">${ST[o.status]}</span></div>
+ <div class="muted">${esc(o.place||'')}${o.items?' · '+esc(o.items):''}</div>
+ <div class="row" style="margin-top:6px"><span class="due">المطلوب ${nf(o.total)} ج</span><span class="muted">${o.status==='new'?'':'اتحصل '+nf(o.collected)+' ج'}</span></div></div>`}).join(''):'<div class="empty">مفيش طلبات هنا. اضغط + لإضافة طلب.</div>';
+}
+function render(){
+ $('#orders').hidden=tab!=='orders';$('#sum').hidden=tab!=='sum';$('#more').hidden=tab!=='more';
+ $('#add').style.display=tab==='orders'?'block':'none';
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+ if(tab==='orders'){stats();renderFilters();renderList()}
+ if(tab==='sum')renderSum();
+ if(tab==='more')renderMore();
+}
+function openSheet(h){$('#pane').innerHTML=h;$('#sheet').classList.add('on');$('#pane').scrollTop=0}
+function closeSheet(){$('#sheet').classList.remove('on')}
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+
+function formNew(){
+ openSheet(`<h2>طلب جديد</h2>
+ <label>اسم العميل / المزارع</label><input id="n_c">
+ <label>رقم التليفون</label><input id="n_p" inputmode="tel">
+ <label>المكان / العنوان</label><input id="n_pl">
+ <label>الأصناف</label><textarea id="n_i" placeholder="مثال: ٢ كيس سماد، ١ لتر مبيد"></textarea>
+ <label>المبلغ المطلوب (جنيه)</label><input id="n_t" inputmode="numeric">
+ <div class="btns2"><button class="btn s" id="n_x">إلغاء</button><button class="btn" id="n_s">حفظ الطلب</button></div>`);
+ $('#n_x').onclick=closeSheet;
+ $('#n_s').onclick=()=>{const c=$('#n_c').value.trim();if(!c){toast('اكتب اسم العميل');return}
+  orders.push({id:'o'+Date.now(),ts:Date.now(),customer:c,phone:$('#n_p').value.trim(),place:$('#n_pl').value.trim(),items:$('#n_i').value.trim(),total:Math.round(+$('#n_t').value.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d))||0),collected:0,status:'new',note:'',photo:'',sig:''});
+  save();closeSheet();render();toast('اتحفظ الطلب')};
+}
+const toEn=s=>String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+let cur=null,drawn=false,newPhoto='';
+function detail(id){
+ const o=orders.find(x=>x.id===id);if(!o)return;cur=o;newPhoto=o.photo||'';drawn=false;
+ const ph=(o.phone||'').replace(/\D/g,'');
+ openSheet(`<div class="row"><h2>${esc(o.customer)}</h2><span class="badge ${o.status}">${ST[o.status]}</span></div>
+ <div class="muted">${esc(o.place||'')}</div>
+ <div class="muted">${esc(o.items||'')}</div>
+ <div class="due" style="margin:8px 0">المطلوب: ${nf(o.total)} ج</div>
+ <div class="btns2">${ph?`<a href="tel:${ph}" style="text-decoration:none"><button class="btn s" style="width:100%">اتصال</button></a><a href="https://wa.me/${ph.startsWith('0')?'2'+ph:ph}" style="text-decoration:none" target="_blank"><button class="btn s" style="width:100%">واتساب</button></a>`:''}</div>
+ <label>المبلغ اللي اتحصل (جنيه)</label><input id="d_c" inputmode="numeric" value="${o.collected||''}">
+ <label>ملاحظة / سبب لو فشل أو جزئي</label><textarea id="d_n">${esc(o.note||'')}</textarea>
+ <label>صورة التسليم</label><input type="file" id="d_f" accept="image/*" capture="environment">
+ <div id="d_img">${o.photo?`<img class="proof" src="${o.photo}">`:''}</div>
+ <label>توقيع المستلم</label><canvas id="sig"></canvas>
+ <button class="btn s" id="d_cl" style="margin-top:6px">مسح التوقيع</button>
+ <label>الحالة</label>
+ <div class="btns"><button class="btn grn" data-s="delivered">تم التسليم</button><button class="btn org" data-s="partial">جزئي</button><button class="btn red" data-s="failed">فشل</button></div>
+ <div class="btns2"><button class="btn s" id="d_del">حذف الطلب</button><button class="btn s" id="d_x">إغلاق</button></div>`);
+ const cv=$('#sig'),r=cv.getBoundingClientRect();cv.width=r.width*2;cv.height=r.height*2;
+ const cx=cv.getContext('2d');cx.lineWidth=5;cx.lineCap='round';cx.strokeStyle='#16301f';
+ if(o.sig){const im=new Image();im.onload=()=>cx.drawImage(im,0,0,cv.width,cv.height);im.src=o.sig}
+ let dn=false;const pt=e=>{const t=e.touches?e.touches[0]:e,b=cv.getBoundingClientRect();return[(t.clientX-b.left)*2,(t.clientY-b.top)*2]};
+ const st=e=>{e.preventDefault();dn=true;const[x,y]=pt(e);cx.beginPath();cx.moveTo(x,y)};
+ const mv=e=>{if(!dn)return;e.preventDefault();const[x,y]=pt(e);cx.lineTo(x,y);cx.stroke();drawn=true};
+ const en=()=>{dn=false};
+ cv.addEventListener('touchstart',st,{passive:false});cv.addEventListener('touchmove',mv,{passive:false});cv.addEventListener('touchend',en);
+ cv.addEventListener('mousedown',st);cv.addEventListener('mousemove',mv);window.addEventListener('mouseup',en);
+ $('#d_cl').onclick=()=>{cx.clearRect(0,0,cv.width,cv.height);drawn=false;o.sig=''};
+ $('#d_x').onclick=closeSheet;
+ $('#d_del').onclick=function(){if(this.dataset.sure){orders=orders.filter(x=>x.id!==o.id);save();closeSheet();render()}else{this.dataset.sure=1;this.textContent='اضغط تاني للتأكيد'}};
+ $('#d_f').onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);newPhoto=c.toDataURL('image/jpeg',.7);$('#d_img').innerHTML=`<img class="proof" src="${newPhoto}">`};im.src=rd.result};rd.readAsDataURL(f)};
+ document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{
+  const s=b.dataset.s;let c=Math.round(+toEn($('#d_c').value)||0);
+  if(s==='delivered'&&!$('#d_c').value)c=o.total;
+  if(s==='failed')c=0;
+  o.status=s;o.collected=c;o.note=$('#d_n').value.trim();o.photo=newPhoto;
+  if(drawn||o.sig===''){o.sig=drawn?cv.toDataURL('image/png'):''}
+  o.done=Date.now();save();closeSheet();render();toast(ST[s])});
+}
+function renderSum(){
+ const days={};orders.forEach(o=>{const k=dayKey(o.ts);(days[k]=days[k]||[]).push(o)});
+ const keys=Object.keys(days).sort().reverse();
+ const all=orders;const sum=(l,f)=>l.reduce((s,o)=>s+f(o),0);
+ $('#sum').innerHTML=`<div class="card" style="border-color:#0f5c2e"><div class="name">الإجمالي</div>
+ <div class="line"><span>عدد الطلبات</span><b>${nf(all.length)}</b></div>
+ <div class="line"><span>تم التسليم</span><b>${nf(all.filter(o=>o.status==='delivered').length)}</b></div>
+ <div class="line"><span>تسليم جزئي</span><b>${nf(all.filter(o=>o.status==='partial').length)}</b></div>
+ <div class="line"><span>فشل التسليم</span><b>${nf(all.filter(o=>o.status==='failed').length)}</b></div>
+ <div class="line"><span>إجمالي المطلوب</span><b>${nf(sum(all,o=>+o.total))} ج</b></div>
+ <div class="line"><span>إجمالي المحصّل</span><b>${nf(sum(all,o=>+o.collected))} ج</b></div></div>`+
+ keys.map(k=>{const l=days[k],c=sum(l,o=>+o.collected),t=sum(l,o=>+o.total);
+ return `<div class="card"><div class="row"><div class="name">${new Date(k).toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'})}</div></div>
+ <div class="line"><span>طلبات</span><b>${nf(l.length)}</b></div>
+ <div class="line"><span>مطلوب</span><b>${nf(t)} ج</b></div>
+ <div class="line"><span>اتحصل</span><b>${nf(c)} ج</b></div>
+ <button class="btn s" data-share="${k}" style="margin-top:8px">ابعت تقرير اليوم واتساب</button></div>`}).join('')||'<div class="empty">لسه مفيش طلبات.</div>';
+ document.querySelectorAll('[data-share]').forEach(b=>b.onclick=()=>{
+  const l=days[b.dataset.share];let m='تقرير التوصيل - الإيمان للخدمات الزراعية\n'+new Date(b.dataset.share).toLocaleDateString('ar-EG')+'\n\n';
+  l.forEach(o=>{m+=`• ${o.customer}: ${ST[o.status]} | مطلوب ${nf(o.total)} | اتحصل ${nf(o.collected)}${o.note?' | '+o.note:''}\n`});
+  m+=`\nالإجمالي: مطلوب ${nf(sum(l,o=>+o.total))} ج، اتحصل ${nf(sum(l,o=>+o.collected))} ج`;
+  window.open('https://wa.me/?text='+encodeURIComponent(m),'_blank')});
+}
+function renderMore(){
+ $('#more').innerHTML=`<div class="card"><div class="name">نسخة احتياطية</div><div class="muted">الطلبات محفوظة على التليفون ده بس.</div>
+ <button class="btn s" id="m_bk" style="margin-top:8px">انسخ البيانات</button>
+ <button class="btn s" id="m_rs" style="margin-top:8px">استرجاع من نسخة</button></div>
+ <div class="card"><div class="name">مسح كل الطلبات</div><button class="btn red" id="m_clr" style="margin-top:8px">مسح الكل</button></div>
+ <div class="muted" style="text-align:center">الإيمان ٢ · الإيمان للخدمات الزراعية</div>`;
+ $('#m_bk').onclick=()=>{const t=JSON.stringify(orders.map(o=>({...o,photo:'',sig:''})));(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('اتنسخت')).catch(()=>prompt('انسخ:',t))};
+ $('#m_rs').onclick=()=>{const t=prompt('الصق النسخة:');if(!t)return;try{const a=JSON.parse(t);if(Array.isArray(a)){orders=a;save();render();toast('اتسترجعت')}}catch(e){toast('النسخة مش سليمة')}};
+ $('#m_clr').onclick=function(){if(this.dataset.s){orders=[];save();render();toast('اتمسحت')}else{this.dataset.s=1;this.textContent='اضغط تاني للتأكيد'}};
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.card[data-id]');if(c)detail(c.dataset.id);
+ const f=e.target.closest('[data-f]');if(f){flt=f.dataset.f;render()}
+ const t=e.target.closest('.tab');if(t){tab=t.dataset.t;render()}
+});
+$('#q').oninput=e=>{q=e.target.value.trim();renderList()};
+$('#add').onclick=formNew;
+$('#refresh').onclick=async()=>{try{const k=await caches.keys();await Promise.all(k.map(x=>caches.delete(x)));const r=await navigator.serviceWorker.getRegistrations();await Promise.all(r.map(x=>x.unregister()))}catch(e){}location.reload()};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+render();
+</script>
+</body>
+</html>
